@@ -1,6 +1,6 @@
 # homebrew-tap
 
-Homebrew Cask tap for [Localboard](https://github.com/sairajchouhan/better-jira).
+Homebrew Cask tap for [LocalBoard](https://github.com/sairajchouhan/LocalBoard).
 
 ```sh
 brew install --cask sairajchouhan/tap/localboard
