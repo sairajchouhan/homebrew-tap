@@ -21,8 +21,8 @@ cask "localboard" do
   end
 
   zap trash: [
-    "~/Library/Application Support/Localboard",
-    "~/Library/Caches/Localboard",
+    "~/Library/Application Support/LocalBoard",
+    "~/Library/Caches/LocalBoard",
     "~/Library/Preferences/dev.localboard.desktop.plist",
   ]
 end
