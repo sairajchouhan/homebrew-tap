@@ -1,8 +1,8 @@
 cask "localboard" do
   arch arm: "aarch64"
 
-  version "0.1.6"
-  sha256 "1937c142fd14bc16b2544a509d5122e4fdbc914aa9e3e169e0c84410feeef340"
+  version "0.1.7"
+  sha256 "879cc7f1c1354c44963faf7e882c6cc40a837740d36fa53063d41cd65459d638"
 
   url "https://github.com/sairajchouhan/LocalBoard/releases/download/v#{version}/LocalBoard_#{version}_#{arch}.dmg"
   name "LocalBoard"
