@@ -9,15 +9,14 @@ cask "localboard" do
   desc "Fast, Linear-inspired local UI for Jira Cloud Kanban boards"
   homepage "https://github.com/sairajchouhan/LocalBoard"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
   depends_on arch: :arm64
 
   app "LocalBoard.app"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/LocalBoard.app"],
-                   sudo: false
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args: ["-dr", "com.apple.quarantine", "{{appdir}}/LocalBoard.app"]
   end
 
   zap trash: [
